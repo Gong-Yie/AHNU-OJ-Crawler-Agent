@@ -1,0 +1,10 @@
+# 敏感信息
+.env
+
+# 运行时文件
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
